@@ -6,3 +6,6 @@ The team worked their way around the bush changing the structure of the initial 
 
 ### Bug when trying to play tracks
 The bug consisted of that the code for playing a track was correct but there was no event happening that let the track play in a loop. The bug was fixed with an event from the same library SDL2.
+
+### Bug when trying to load all the artist
+The bug couldn't be fixed, the idea in the first place was to get all the artists, keep them in a list, and display them little by little. That didn't work because it filled the memory very quickly. Now the artists are loaded in small groups and you can load previous and new artists whenever you want.
