@@ -9,3 +9,6 @@ The bug consisted of that the code for playing a track was correct but there was
 
 ### Bug when trying to load all the artist
 The bug couldn't be fixed, the idea in the first place was to get all the artists, keep them in a list, and display them little by little. That didn't work because it filled the memory very quickly. Now the artists are loaded in small groups and you can load previous and new artists whenever you want.
+
+### Trying to access an unexisting next or previous page
+Created a list that contains all the songs of an artist and calculates how many pages can be created with them.
