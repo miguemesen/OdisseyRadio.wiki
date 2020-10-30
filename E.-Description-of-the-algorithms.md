@@ -1,1 +1,2 @@
-Test
+### csvparser
+Takes an ip stream from a csv file and parses it into a matrix. This piece of code works excellent with a low-resource computer due to that it is written as a finite-state machine and is consuming one character at a time. Parsing huge csv files through iteration would be impossible and the memory would quickly fill up. This code was inspired by a stackoverflow post. Credit where credits due, here is the owner of the code[Sastanin](https://stackoverflow.com/users/25450/sastanin)
