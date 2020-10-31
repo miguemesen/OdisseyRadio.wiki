@@ -7,7 +7,7 @@
 **Iteration 1**
 ![](https://github.com/miguemesen/OdisseyRadio/blob/master/iteracion%201.GIF)
 
-** Iteration 2**
+**Iteration 2**
 ![](https://github.com/miguemesen/OdisseyRadio/blob/master/iteracion%202.GIF)
 
 **An example of the backlog is shown, in which you can see some examples of the user stories and the yellow object are the tasks found within each story**
