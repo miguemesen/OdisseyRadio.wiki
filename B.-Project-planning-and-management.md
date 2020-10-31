@@ -9,3 +9,6 @@
 
 ** Iteración 2 **
 ![](https://github.com/miguemesen/OdisseyRadio/blob/master/iteracion%202.GIF)
+
+**Se muestra un ejemplo del backlog, en el que se observan algunos ejemplos de las historias de usuario y el objeto amarillo son las tareas que se encuentran dentro de cada historia**
+![](https://github.com/miguemesen/OdisseyRadio/blob/master/EjemploBack.GIF)
